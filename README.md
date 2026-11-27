@@ -14,6 +14,7 @@
 | Проект | Что это |
 |---|---|
 | [password-generator](https://github.com/lagger-dev/password-generator) | генератор надёжных паролей в терминале |
+| [todo-cli](https://github.com/lagger-dev/todo-cli) | список задач в консоли с сохранением в JSON |
 
 Список растёт, заглядывай почаще.
 
