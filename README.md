@@ -1,2 +1,32 @@
-# lagger
-bio
+# Привет, я lagger-dev 👋
+
+Пишу маленькие проекты на Python и учусь делать их лучше. Каждый день выкладываю что-то новое, так что тут всегда есть что посмотреть.
+
+## Чем занимаюсь
+
+- пишу утилиты для терминала
+- пробую боты, мини-сервисы и автоматизацию
+- учу Python, git и всё, что рядом
+- выкладываю по одному проекту в день
+
+## Что уже есть
+
+| Проект | Что это |
+|---|---|
+| [password-generator](https://github.com/lagger-dev/password-generator) | генератор надёжных паролей в терминале |
+
+Список растёт, заглядывай почаще.
+
+## Стек
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## Связаться со мной
+
+Telegram: [@lagger_x](https://t.me/lagger_x)
+
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/lagger_x)
+
+Пиши, если есть идея для проекта или хочешь что-то обсудить.
