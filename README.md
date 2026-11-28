@@ -35,4 +35,5 @@ Email: catconsole1@gmail.com
 Все мои проекты бесплатные и с открытым кодом. Если что-то из них пригодилось и хочется сказать спасибо, можно поддержать меня как автора. Это добровольно, и я очень это ценю.
 
 [![Поддержать автора](https://img.shields.io/badge/Поддержать_автора-FF5E5B?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nazcukibot)
+
 [![Просмотры](https://komarev.com/ghpvc/?username=intergodd&icon=eye&color=26A5E4&style=flat-square)](https://visitcount.itsvg.in)
