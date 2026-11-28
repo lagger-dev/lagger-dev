@@ -25,6 +25,7 @@
 ## Связаться со мной
 
 Telegram: [@lagger_x](https://t.me/lagger_x)
+
 Email: catconsole1@gmail.com
 
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/lagger_x)
