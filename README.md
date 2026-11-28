@@ -33,3 +33,9 @@ Telegram: [@lagger_x](https://t.me/lagger_x)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/lagger_x)
 
 Пиши, если есть идея для проекта или хочешь что-то обсудить.
+
+## Поддержать автора
+
+Все мои проекты бесплатные и с открытым кодом. Если что-то из них пригодилось и хочется сказать спасибо, можно поддержать меня как автора. Это добровольно, и я очень это ценю.
+
+[![Поддержать автора](https://img.shields.io/badge/Поддержать_автора-FF5E5B?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nazcukibot)
