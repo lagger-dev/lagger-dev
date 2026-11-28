@@ -11,8 +11,6 @@
 | [tg-reminder-bot](https://github.com/lagger-dev/tg-reminder-bot) | Telegram-бот, который напоминает о делах обычным текстом |
 | [crypto-price-alert](https://github.com/lagger-dev/crypto-price-alert) | Telegram-бот, который следит за курсом монет и пишет при резком изменении |
 
-Список растёт, заглядывай почаще.
-
 ##  GitHub Stats
 ![](https://github-readme-stats.shion.dev/api?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 ![](https://streak-stats.demolab.com/?user=lagger-dev&theme=dark&hide_border=false)
@@ -32,10 +30,9 @@ Email: catconsole1@gmail.com
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/lagger_x)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:catconsole1@gmail.com) 
 
-Пиши, если есть идея для проекта или хочешь что-то обсудить.
-
 ## Поддержать автора
 
 Все мои проекты бесплатные и с открытым кодом. Если что-то из них пригодилось и хочется сказать спасибо, можно поддержать меня как автора. Это добровольно, и я очень это ценю.
 
 [![Поддержать автора](https://img.shields.io/badge/Поддержать_автора-FF5E5B?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nazcukibot)
+[![Просмотры](https://komarev.com/ghpvc/?username=intergodd&icon=eye&color=26A5E4&style=flat-square)](https://visitcount.itsvg.in)
