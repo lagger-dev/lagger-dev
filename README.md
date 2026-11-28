@@ -1,13 +1,5 @@
 # Привет, я lagger-dev 👋
-
 Пишу маленькие проекты на Python и учусь делать их лучше. Каждый день выкладываю что-то новое, так что тут всегда есть что посмотреть.
-
-## Чем занимаюсь
-
-- пишу утилиты для терминала
-- пробую боты, мини-сервисы и автоматизацию
-- учу Python, git и всё, что рядом
-- выкладываю по одному проекту в день
 
 ## Что уже есть
 
@@ -19,7 +11,10 @@
 | [tg-reminder-bot](https://github.com/lagger-dev/tg-reminder-bot) | Telegram-бот, который напоминает о делах обычным текстом |
 | [crypto-price-alert](https://github.com/lagger-dev/crypto-price-alert) | Telegram-бот, который следит за курсом монет и пишет при резком изменении |
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lagger-dev&layout=compact&hide_border=true&theme=dark)
+##  GitHub Stats
+![](https://github-readme-stats.shion.dev/api?username=intergodd&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![](https://streak-stats.demolab.com/?user=intergodd&theme=dark&hide_border=false)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=intergodd&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 Список растёт, заглядывай почаще.
 
