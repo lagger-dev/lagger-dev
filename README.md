@@ -16,6 +16,7 @@
 | [password-generator](https://github.com/lagger-dev/password-generator) | генератор надёжных паролей в терминале |
 | [todo-cli](https://github.com/lagger-dev/todo-cli) | список задач в консоли с сохранением в JSON |
 | [steam-price-tracker](https://github.com/lagger-dev/steam-price-tracker) | бот, который следит за скидками в Steam и пишет в Telegram |
+| [tg-reminder-bot](https://github.com/lagger-dev/tg-reminder-bot) | Telegram-бот, который напоминает о делах обычным текстом |
 
 Список растёт, заглядывай почаще.
 
