@@ -19,6 +19,8 @@
 | [tg-reminder-bot](https://github.com/lagger-dev/tg-reminder-bot) | Telegram-бот, который напоминает о делах обычным текстом |
 | [crypto-price-alert](https://github.com/lagger-dev/crypto-price-alert) | Telegram-бот, который следит за курсом монет и пишет при резком изменении |
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lagger-dev&layout=compact&hide_border=true&theme=dark)
+
 Список растёт, заглядывай почаще.
 
 ## Стек
