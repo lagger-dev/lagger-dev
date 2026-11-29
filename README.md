@@ -11,6 +11,7 @@
 | [tg-reminder-bot](https://github.com/lagger-dev/tg-reminder-bot) | Telegram-бот, который напоминает о делах обычным текстом |
 | [crypto-price-alert](https://github.com/lagger-dev/crypto-price-alert) | Telegram-бот, который следит за курсом монет и пишет при резком изменении |
 | [clipboard-history](https://github.com/lagger-dev/clipboard-history) | история буфера обмена с поиском |
+| [uptime-monitor](https://github.com/lagger-dev/uptime-monitor) | следит за сайтами и пишет в Telegram, если какой-то упал |
 
 ##  GitHub Stats
 ![](https://github-readme-stats.shion.dev/api?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
