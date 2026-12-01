@@ -13,6 +13,7 @@
 | [clipboard-history](https://github.com/lagger-dev/clipboard-history) | история буфера обмена с поиском |
 | [uptime-monitor](https://github.com/lagger-dev/uptime-monitor) | следит за сайтами и пишет в Telegram, если какой-то упал |
 | [tg-shop-bot](https://github.com/lagger-dev/tg-shop-bot) | магазин в Telegram: каталог, корзина, заказы и управление товарами прямо в боте |
+| [hh-vacancy-bot](https://github.com/lagger-dev/hh-vacancy-bot) | Telegram-бот, который следит за новыми вакансиями по ключевым словам |
 
 ##  GitHub Stats
 ![](https://github-readme-stats.shion.dev/api?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
