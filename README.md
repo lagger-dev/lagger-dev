@@ -1,5 +1,5 @@
 # Привет, я lagger-dev 👋
-Пишу маленькие проекты на Python и учусь делать их лучше. Каждый день выкладываю что-то новое, так что тут всегда есть что посмотреть.
+Пишу маленькие проекты на Python и Node.js и учусь делать их лучше. Каждый день выкладываю что-то новое, так что тут всегда есть что посмотреть.
 
 ## Что уже есть
 
@@ -14,6 +14,7 @@
 | [uptime-monitor](https://github.com/lagger-dev/uptime-monitor) | следит за сайтами и пишет в Telegram, если какой-то упал |
 | [tg-shop-bot](https://github.com/lagger-dev/tg-shop-bot) | магазин в Telegram: каталог, корзина, заказы и управление товарами прямо в боте |
 | [hh-vacancy-bot](https://github.com/lagger-dev/hh-vacancy-bot) | Telegram-бот, который следит за новыми вакансиями по ключевым словам |
+| [banner](https://github.com/lagger-dev/banner) | печатает текст большими буквами в терминале, со своими шрифтами |
 
 ##  GitHub Stats
 ![](https://github-readme-stats.shion.dev/api?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
