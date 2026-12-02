@@ -16,6 +16,7 @@
 | [hh-vacancy-bot](https://github.com/lagger-dev/hh-vacancy-bot) | Telegram-бот, который следит за новыми вакансиями по ключевым словам |
 | [banner](https://github.com/lagger-dev/banner) | печатает текст большими буквами в терминале, со своими шрифтами |
 | [dice-roller](https://github.com/lagger-dev/dice-roller) | бросает кубики из терминала по записи вроде 2d6+3 |
+| [rock-paper-scissors-js](https://github.com/lagger-dev/rock-paper-scissors-js) | камень, ножницы, бумага против компьютера со счётом очков |
 
 ##  GitHub Stats
 ![](https://github-readme-stats.shion.dev/api?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
