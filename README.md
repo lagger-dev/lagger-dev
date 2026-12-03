@@ -19,6 +19,7 @@
 | [rock-paper-scissors-js](https://github.com/lagger-dev/rock-paper-scissors-js) | камень, ножницы, бумага против компьютера со счётом очков |
 | [guess-the-number-js](https://github.com/lagger-dev/guess-the-number-js) | игра «угадай число» с подсказками больше и меньше, на JavaScript |
 | [qr-page](https://lagger-dev.github.io/qr-page/) | QR-код из ссылки прямо в браузере, без регистрации |
+| [password-checker](https://github.com/lagger-dev/password-checker) | оценивает надёжность пароля и подсказывает, что улучшить, без отправки в сеть |
 
 ##  GitHub Stats
 ![](https://github-readme-stats.shion.dev/api?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
