@@ -20,6 +20,9 @@
 | [guess-the-number-js](https://github.com/lagger-dev/guess-the-number-js) | игра «угадай число» с подсказками больше и меньше, на JavaScript |
 | [qr-page](https://lagger-dev.github.io/qr-page/) | QR-код из ссылки прямо в браузере, без регистрации |
 | [password-checker](https://github.com/lagger-dev/password-checker) | оценивает надёжность пароля и подсказывает, что улучшить, без отправки в сеть |
+| [random-picker](https://github.com/lagger-dev/random-picker) | выбирает случайного победителя из списка или файла |
+| [sparkline](https://github.com/lagger-dev/sparkline) | мини-график из чисел блоками прямо в терминале |
+| [markdown-toc](https://github.com/lagger-dev/markdown-toc) | оглавление для Markdown по заголовкам, со ссылками как на GitHub |
 
 ##  GitHub Stats
 ![](https://github-readme-stats.shion.dev/api?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
