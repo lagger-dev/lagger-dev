@@ -23,6 +23,8 @@
 | [random-picker](https://github.com/lagger-dev/random-picker) | выбирает случайного победителя из списка или файла |
 | [sparkline](https://github.com/lagger-dev/sparkline) | мини-график из чисел блоками прямо в терминале |
 | [markdown-toc](https://github.com/lagger-dev/markdown-toc) | оглавление для Markdown по заголовкам, со ссылками как на GitHub |
+| [word-counter](https://github.com/lagger-dev/word-counter) | считает слова, символы и время чтения текстового файла |
+| [pomodoro-cli](https://github.com/lagger-dev/pomodoro-cli) | таймер Помодоро в терминале с циклами работы и отдыха |
 
 ##  GitHub Stats
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
