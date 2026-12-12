@@ -12,7 +12,7 @@
 
 ## Связаться со мной
 
-Telegram: [@lagger_x](https://t.me/lagger_x)
+Telegram: [@p2pswapper](https://t.me/p2pswapper)
 
 Email: catconsole1@gmail.com
 
