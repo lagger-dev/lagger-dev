@@ -28,6 +28,7 @@
 | [unit-converter](https://github.com/lagger-dev/unit-converter) | переводит единицы длины, веса и температуры из командной строки |
 | [habit-tracker](https://github.com/lagger-dev/habit-tracker) | трекер привычек в терминале со сериями и статистикой |
 | [snake-terminal](https://github.com/lagger-dev/snake-terminal) | классическая змейка в терминале с ускорением и таблицей рекордов |
+| [what-site-sees](https://github.com/lagger-dev/what-site-sees) | что браузер отдаёт о тебе без разрешений, и что с разрешением |
 
 ##  GitHub Stats
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
