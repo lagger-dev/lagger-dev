@@ -18,13 +18,6 @@ Email: catconsole1@gmail.com
 
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/lagger_x)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:catconsole1@gmail.com) 
-
-## Поддержать автора
-
-Все мои проекты бесплатные и с открытым кодом. Если что-то из них пригодилось и хочется сказать спасибо, можно поддержать меня как автора. Это добровольно, и я очень это ценю.
-
-[![Поддержать автора](https://img.shields.io/badge/Поддержать_автора-FF5E5B?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nazcukibot)
-
 [![Просмотры](https://komarev.com/ghpvc/?username=lagger-dev&icon=eye&color=26A5E4&style=flat-square)](https://visitcount.itsvg.in)
 
 Сайтик мой https://zalupan.site/
