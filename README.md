@@ -1,9 +1,6 @@
 # Привет, я lagger-dev 👋
 Пишу маленькие проекты на Python и JavaScript и HTML и Golang и учусь делать их лучше. Каждый день выкладываю что-то новое, так что тут всегда есть что посмотреть.
 
-##  GitHub Stats
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=lagger-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
 ## Стек
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
