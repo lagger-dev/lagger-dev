@@ -1,18 +1,4 @@
-# Привет, я lagger-dev 👋
-Пишу маленькие проекты на Python и JavaScript и HTML и Golang и учусь делать их лучше. Каждый день выкладываю что-то новое, так что тут всегда есть что посмотреть.
+№ Дарова я лаггер-дев
+я буду писать маленькие репо на расте
+раньше писал на голанге на пайтоне и понял что это все хуйня и нужно что-то новое и хочется движухи
 
-## Стек
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## Связаться со мной
-
-Email: catconsole1@gmail.com
-
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/lagger_x)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:catconsole1@gmail.com) 
-[![Просмотры](https://komarev.com/ghpvc/?username=lagger-dev&icon=eye&color=26A5E4&style=flat-square)](https://visitcount.itsvg.in)
-
-Сайтик мой https://zalupan.site/
