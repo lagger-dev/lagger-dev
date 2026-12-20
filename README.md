@@ -41,14 +41,6 @@ fn main() {
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lagger-dev&layout=compact&hide_border=true&bg_color=17151A&title_color=F0AFC0&text_color=C9C2C8" height="165" alt="Top languages">
 </div>
 
-## Проект
-
-<p>
-  <a href="https://github.com/lagger-dev/lagger-site">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lagger-dev&repo=lagger-site&hide_border=true&bg_color=17151A&title_color=F0AFC0&text_color=C9C2C8&icon_color=C7D7C2" alt="lagger-site">
-  </a>
-</p>
-
 <div align="center">
   <sub>маленькие проекты, чистый код, немного ночного вдохновения</sub>
 </div>
